@@ -1,0 +1,34 @@
+{
+  "packages": [
+    {
+      "name": "PTMoSpoCo MINIMA",
+      "maintainer": "PT Motorsport",
+      "websiteUrl": "https://www.ptmotorsport.com.au/?srsltid=AfmBOorhvWI3lTURU7egqrSaZV_LBRBm2B3WPi9-Lq0OEMpmxNKiARd1",
+      "Url": "https://github.com/ptmotorsport/RA4M1-Custom/blob/main/PTMoSpoCo-RA4M1.zip",
+      "email": "support@ptmotorsport.com.au",
+      "platforms": [
+        {
+          "name": "PT MoSpoCo Boards",
+          "architecture": "renesas_uno",
+          "version": "1.0.1",
+          "deprecated": false,
+          "category": "Contributed",
+          "url": "https://github.com/ptmotorsport/RA4M1-Custom/blob/main/PTMoSpoCo-RA4M1.zip",
+          "archiveFileName": "PTMoSpoCo-RA4M1.zip",
+          "checksum": "SHA-256:1F9EBFC043D68984D9D9940C162F9E14E16D6407F2B3D553D43B9D15906C67E2",
+          "size": "9140630",
+          "boards": [
+            {
+              "name": "RA4M1 PT MoSpoCo"
+            }
+          ],
+          "tools": [],
+          "help": {
+            "online": "https://www.arduino.cc/en/Reference/HomePage"
+          }
+        }
+      ],
+      "IsTrusted": true
+    }
+  ]
+} 
